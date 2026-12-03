@@ -1,6 +1,7 @@
 from .core import hitung_luas, hitung_keliling
 
-def tampilkan_menu():
+
+def main() -> None:
     print("      PROGRAM SEGI LIMA (PENTAGON)     ")
     try:
         sisi = float(input("Masukkan panjang sisi segi lima (cm): "))

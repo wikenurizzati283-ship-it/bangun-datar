@@ -3,6 +3,8 @@ import os
 import belah_ketupat.view
 import lingkaran.view
 import persegi_panjang.view
+import segi_enam.view
+import segi_lima.view
 import segitiga_sisi.view
 import segitiga_siku.view
 
@@ -16,6 +18,8 @@ def tampilkan_menu() -> None:
         print("3. Lingkaran")
         print("4. Belah Ketupat")
         print("5. Segitiga Sama Sisi")
+        print("6. Segi Lima")   
+        print("7. segi Enam")
         print("0. Keluar")
 
         pilihan: int = int(input("Masukkan opsi: "))
@@ -36,6 +40,12 @@ def tampilkan_menu() -> None:
             case 5:
                 os.system("cls")
                 segitiga_sisi.view.main()
+            case 6:
+                os.system("cls")
+                segi_lima.view.main()
+            case 7:
+                os.system("cls")
+                segi_enam.view.main()
             case 0:
                 os.system("cls")
                 print("Terima kasih")
