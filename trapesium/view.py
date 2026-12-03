@@ -1,7 +1,7 @@
 from .core import hitung_keliling, hitung_luas
 
 
-def tampilkan_menu():
+def main() -> None:
     print("            PROGRAM TRAPESIUM            ")
     try:
         sisi_atas = float(input("Masukkan panjang sisi atas / sejajar a (cm): "))

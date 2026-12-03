@@ -1,7 +1,7 @@
 from .core import hitung_keliling, hitung_luas
 
 
-def tampilkan_menu():
+def main() -> None:
     print("         PROGRAM JAJAR GENJANG           ")
     try:
         alas = float(input("Masukkan panjang alas (cm): "))
